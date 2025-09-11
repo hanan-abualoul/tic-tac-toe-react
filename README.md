@@ -64,8 +64,14 @@ To get a local copy up and running, follow these simple steps:
    git clone https://github.com/hanan-abualoul/tic-tac-toe-react.git
    ```
 2. **Navigate to the project directory:**
+   ```bash
    cd tic-tac-toe-react
+   ```
 3. **Install dependencies:**
+   ```bash
    npm install
+   ```
 4. **Run the development server:**
+   ```bash
    npm run dev
+   ```
